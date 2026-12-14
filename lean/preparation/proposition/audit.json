@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "二十三是普查范围外的新增素数，单独保留。",
+      "clause": "source-claim",
+      "conclusion": "三项初态胜负依次为先手败、先手胜、先手败。",
+      "definitions": "各局用相应模数加法，单位元为零，步长集合初始为空。",
+      "dependencies": "前两项也在普查中，最后一项原文报告两套搜索一致。",
+      "hypotheses": "统一使用先手开局和不能继续者输的规则。",
+      "nonvacuity": "三个剩余类群非空，均有合法的非零首步。",
+      "quantifiers": "分别指定二十一、二十二和二十三三个循环阶数。",
+      "scope_and_credit": "第七页只给三个有限结果，没有声称证明一般素数猜想。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "df7c9065d1e561a9b21d554755175f2d830131ff3c498933bef07bd9ea199cb7",
+  "repository": "lean4human/L4H-20261214-125423-F29D-GordonGameCyclicWinnersForOrdersTwentyOneThroughTwentyThree",
+  "reviewer_operation": "site-review-D1XBBX9aiyMmhCIB0YdQs-iH5uf9kNFuBeix6eYTT_g",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "分别指定二十一、二十二和二十三三个循环阶数。各局用相应模数加法，单位元为零，步长集合初始为空。统一使用先手开局和不能继续者输的规则。三项初态胜负依次为先手败、先手胜、先手败。二十三是普查范围外的新增素数，单独保留。三个剩余类群非空，均有合法的非零首步。前两项也在普查中，最后一项原文报告两套搜索一致。第七页只给三个有限结果，没有声称证明一般素数猜想。",
+  "source_digest": "3f31ecbf656d27fcbd59c643c86d3bbcbd619b8f16e807dbf7c12a08977bd69a",
+  "target_id": "proposition"
+}
