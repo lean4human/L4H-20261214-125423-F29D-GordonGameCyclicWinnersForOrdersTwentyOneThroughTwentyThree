@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "0603c0e7f4530e79967d2da32e18697a0d4b165fab3a78d7feca2bf2ef43d586",
-      "source": {
-        "revision": "1a3b10a9fabddd15f8f657016ec1293cb3a4f1fa",
-        "path": "README.md",
-        "sha256": "3f31ecbf656d27fcbd59c643c86d3bbcbd619b8f16e807dbf7c12a08977bd69a",
-        "authors": [
-          "Tong Niu"
-        ],
-        "locator": "Page 7, Section 5.1, One new prime",
-        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "The winners on cyclic groups of orders $21,22,23$ are Black, White and Black, respectively.",
@@ -35,7 +23,43 @@
           "title": "二十一至二十三阶循环群的 Gordon 游戏胜负",
           "value": "最后一项给主表范围之外增加了一个素数情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the original order and inclusivity of each finite range. Terminal means the next player has no legal move.",
+        "correspondence": {
+          "conclusion": "The winners on cyclic groups of orders $21,22,23$ are Black, White and Black, respectively.",
+          "correspondence": "The last case adds a prime beyond the main census.",
+          "definitions": "The file gives the legal steps and finite minimax definition, with the stated group and parameters.",
+          "hypotheses": "Use the finite group with the stated order or multiplication. In the Gordon game White starts at the identity. Both the new position and the step must be unused. A player who cannot move loses.",
+          "reviewer": "site-review-D1XBBX9aiyMmhCIB0YdQs-iH5uf9kNFuBeix6eYTT_g",
+          "scope": "Page 7, Section 5.1, One new prime",
+          "source_statement": "prime"
+        },
+        "dependencies": "Lean and Mathlib finite sets, finite types and natural number arithmetic.",
+        "domains": "Finite groups represented by tables or explicit finite operations. Cyclic groups are additive residue groups.",
+        "evidence": {
+          "audit_sha256": "88cb7a77899139a0f2cd39c27d1d24e40f274932fd02be719bc80bc5974ed32f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "df7c9065d1e561a9b21d554755175f2d830131ff3c498933bef07bd9ea199cb7"
+        },
+        "nonvacuity": "The concrete groups and game starts exist for each specified order. The prime conjecture includes every prime past five.",
+        "preparer": "site-publication-1a3b10a9fabddd15f8f657016ec1293cb3a4f1fa",
+        "reviewer": "site-review-D1XBBX9aiyMmhCIB0YdQs-iH5uf9kNFuBeix6eYTT_g",
+        "source_sha256": "3f31ecbf656d27fcbd59c643c86d3bbcbd619b8f16e807dbf7c12a08977bd69a",
+        "target_digest": "0603c0e7f4530e79967d2da32e18697a0d4b165fab3a78d7feca2bf2ef43d586"
+      },
+      "source": {
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 7, Section 5.1, One new prime",
+        "path": "README.md",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026.",
+        "revision": "1a3b10a9fabddd15f8f657016ec1293cb3a4f1fa",
+        "sha256": "3f31ecbf656d27fcbd59c643c86d3bbcbd619b8f16e807dbf7c12a08977bd69a"
+      },
+      "state": "ready",
+      "target_digest": "0603c0e7f4530e79967d2da32e18697a0d4b165fab3a78d7feca2bf2ef43d586"
     }
   }
 }
